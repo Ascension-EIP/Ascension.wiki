@@ -1,7 +1,7 @@
-> **Last updated:** 3rd March 2026\
-> **Version:** 1.1\
-> **Authors:** Nicolas TORO\
-> **Status:** Done\
+> **Last updated:** 11th March 2026
+> **Version:** 1.2
+> **Authors:** Nicolas TORO
+> **Status:** Done
 > {.is-success}
 
 ***
@@ -124,7 +124,7 @@
 
     ## 5. AI Pipelines
 
-    The Python service (`apps/ai/`) implements two independent pipelines, each as a dedicated RabbitMQ consumer.
+    The Python service (`apps/ai/`) implements two independent pipelines, each as a dedicated RabbitMQ worker.
 
     ### Pipeline 1 — Vision (GPU-intensive)
 
@@ -153,10 +153,10 @@
     5. ACK/NACK  — basic_ack on success; basic_nack(requeue=True) on exception
     ```
 
-    Each consumer: declares its queue as durable, sets `prefetch_count=1`, retries RabbitMQ connection up to 12 × 5 s on startup.
+    Each worker: declares its queue as durable, sets `prefetch_count=1`, retries RabbitMQ connection up to 12 × 5 s on startup.
 
     **Current implementation status:**
-    - ✅ `vision.skeleton` — implemented in `apps/ai/consumer.py`
+    - ✅ `vision.skeleton` — implemented in `apps/ai/src/worker.py`
     - 🔲 `vision.hold_detection`, `vision.advice`, `vision.ghost`, `training.program` — planned
 
     ---
