@@ -66,7 +66,7 @@ This is a **monorepo** managed by [moonrepo](https://moonrepo.dev), containing a
     │   └── ai/                 # Python AI workers (MediaPipe, OpenCV)
     └── docs/                   # All project documentation
 
-Each app under `apps/` is independently buildable and deployable. See the [Monorepo Guide](developer-guide-architecture-monorepo-guide) for the full structure, moonrepo task conventions, and CI/CD workflow.
+Each app under `apps/` is independently buildable and deployable. See the [Monorepo Guide](docs/developer_guide/architecture/monorepo-guide) for the full structure, moonrepo task conventions, and CI/CD workflow.
 
 ***
 
@@ -89,7 +89,7 @@ For the full rationale behind every technology choice, see the [Architecture Dec
 
 ## Getting Started
 
-> Full step-by-step instructions, prerequisites, and environment variables are in the **[Development Environment Setup](developer-guide-architecture-deployment-development)** guide.
+> Full step-by-step instructions, prerequisites, and environment variables are in the **[Development Environment Setup](docs/developer_guide/architecture/deployment/development)** guide.
 
 **Quick start (local dev):**
 
@@ -112,7 +112,7 @@ moon run server:dev     # Rust API
 moon run ai:dev         # Python AI worker
 ```
 
-For production deployment, see the [Production Setup Guide](developer-guide-architecture-deployment-production).
+For production deployment, see the [Production Setup Guide](docs/developer_guide/architecture/deployment/production).
 
 ***
 
@@ -121,15 +121,15 @@ For production deployment, see the [Production Setup Guide](developer-guide-arch
 | Topic                     | Document                                                                                   |
 | :------------------------ | :----------------------------------------------------------------------------------------- |
 | Architecture overview     | [Architecture README](docs/developer_guide/architecture/Home)                         |
-| System design & patterns  | [System Overview](developer-guide-architecture-system-overview)                    |
-| Monorepo & moonrepo guide | [Monorepo Guide](developer-guide-architecture-monorepo-guide)                      |
-| Database schema & ERD     | [Database Schema](developer-guide-architecture-specifications-database-schema)     |
-| API specification         | [API Specification](developer-guide-architecture-specifications-api-specification) |
-| Development environment   | [Dev Setup](developer-guide-architecture-deployment-development)                   |
-| Production deployment     | [Production Setup](developer-guide-architecture-deployment-production)             |
-| Git branch conventions    | [Branch Standards](git-git-branch-standards-guide)                                 |
-| Git commit conventions    | [Commit Standards](git-git-commit-standards-guide)                                 |
-| Markdown style guide      | [Markdown Guidelines](guidelines-markdown-guidelines)                              |
+| System design & patterns  | [System Overview](docs/developer_guide/architecture/system-overview)                    |
+| Monorepo & moonrepo guide | [Monorepo Guide](docs/developer_guide/architecture/monorepo-guide)                      |
+| Database schema & ERD     | [Database Schema](docs/developer_guide/architecture/specifications/database-schema)     |
+| API specification         | [API Specification](docs/developer_guide/architecture/specifications/api-specification) |
+| Development environment   | [Dev Setup](docs/developer_guide/architecture/deployment/development)                   |
+| Production deployment     | [Production Setup](docs/developer_guide/architecture/deployment/production)             |
+| Git branch conventions    | [Branch Standards](docs/git/git-branch-standards-guide)                                 |
+| Git commit conventions    | [Commit Standards](docs/git/git-commit-standards-guide)                                 |
+| Markdown style guide      | [Markdown Guidelines](docs/guidelines/markdown-guidelines)                              |
 
 ***
 

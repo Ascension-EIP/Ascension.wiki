@@ -25,12 +25,12 @@ Before opening an issue, check the existing documentation:
 
 | Need                            | Document                                                                                     |
 | :------------------------------ | :------------------------------------------------------------------------------------------- |
-| Local dev setup                 | [Development Environment Setup](developer-guide-architecture-deployment-development) |
-| Production deployment           | [Production Setup Guide](developer-guide-architecture-deployment-production)         |
+| Local dev setup                 | [Development Environment Setup](docs/developer_guide/architecture/deployment/development) |
+| Production deployment           | [Production Setup Guide](docs/developer_guide/architecture/deployment/production)         |
 | Architecture & design decisions | [Architecture README](docs/developer_guide/architecture/Home)                           |
-| API reference                   | [API Specification](developer-guide-architecture-specifications-api-specification)   |
-| Database schema                 | [Database Schema](developer-guide-architecture-specifications-database-schema)       |
-| Monorepo & moonrepo             | [Monorepo Guide](developer-guide-architecture-monorepo-guide)                        |
+| API reference                   | [API Specification](docs/developer_guide/architecture/specifications/api-specification)   |
+| Database schema                 | [Database Schema](docs/developer_guide/architecture/specifications/database-schema)       |
+| Monorepo & moonrepo             | [Monorepo Guide](docs/developer_guide/architecture/monorepo-guide)                        |
 
 ***
 
