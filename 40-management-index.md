@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD041 -->
+
 > **Last updated:** 16th March 2026\
 > **Version:** 1.1\
 > **Authors:** Nicolas\
@@ -19,7 +21,12 @@
 
 ## Roadmaps
 
+*   [Roadmap fonctionnelle](./roadmap-fonctionnelle)
 *   [Roadmap fonctionnelle future (Action Plan → BTP → Post-EIP)](./roadmap-fonctionnalites-futures)
+*   [Action Plan — Ascension (Technical Track)](./action-plan-ascension-technical-track)
+*   [Ascension Action Plan](./ascension-action-plan)
+*   [Ascension Beta Test Plan (BTP)](./ascension-beta-test-plan)
+*   [Ascension Alpha Test Plan (ATP)](./ascension-alpha-test-plan)
 
 ***
 
