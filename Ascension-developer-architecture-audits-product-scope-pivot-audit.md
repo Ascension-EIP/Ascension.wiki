@@ -129,7 +129,7 @@ All living documentation was updated to reflect the canonical model above:
 *   **Project & AI Agent Instructions:** `Home`, `.agents/instructions.md` (symlinked by `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`), `Ascension-developer-agents-pre-prompt-en`, `Ascension-developer-agents-pre-prompt-fr`.
 *   **Top-Level & User Docs:** `Ascension-readme`, `Ascension-user-readme`, `Ascension-developer-glossary`.
 *   **Architecture & Specifications:** `Ascension-developer-architecture-globale-architecture`, `Ascension-developer-architecture-specifications-database-schema`, `Ascension-developer-architecture-specifications-api-specification`.
-*   **AI Worker Docs:** `Ascension-developer-apps-ai-overview`, `Ascension-developer-apps-ai-pipeline-details`, `Ascension-developer-apps-ai-pipeline-2d-decomposition` (removed Ghost-on-video & video-vs-ghost comparison Bloc D, standardized on feasible beta).
+*   **AI Worker Docs:** `Ascension-developer-apps-ai-overview`, `docs/Ascension/developer/apps/ai/pipeline-details.md`, `Ascension-developer-apps-ai-pipeline-2d-decomposition-readme` (removed Ghost-on-video & video-vs-ghost comparison Bloc D, standardized on feasible beta).
 *   **Administrative & EIP Deliverables:** `Ascension-administrative-readme`, `Ascension-administrative-features-catalog`, `Ascension-administrative-functional-roadmap`, `Ascension-administrative-action-plan`, `Ascension-administrative-beta-test-plan`, `Ascension-administrative-acceptance-test-plan`, `Ascension-administrative-pricing-subscriptions`, `Ascension-administrative-infrastructure-needs`, `Ascension-administrative-eip-objectives-delivery-mandatory-2-architecture-and-data-diagrams`, and `Ascension-drafts-Schèmas Ascension`.
 
 ### 3. Code & Database Migration Drift (Flagged for Engineering)
