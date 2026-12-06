@@ -1,11 +1,5 @@
 # Files in this folder
 
-## Pitch Deck
-
-[PDF](./Ascension_-_Pitch_Deck.pdf)
-
-[Ascension\_-\_Pitch\_Deck.pptx](./Ascension_-_Pitch_Deck.pptx)
-
 ## Pitch Deck (long)
 
 [PDF](./Ascension_-_Pitch_Deck_long.pdf)
